@@ -1,0 +1,24 @@
+{
+	"class" : {
+		"beginCapture" : "ek-MCPServer 11/5/2026 11:48",
+		"captureLock" : "ek-MCPServer 11/5/2026 11:48",
+		"clearSessionResults" : "ek-MCPServer 11/5/2026 11:42",
+		"description" : "jpau 3/24/2026 14:50",
+		"endCapture" : "ek-MCPServer 11/5/2026 11:48",
+		"generateVariableName" : "jpau 3/24/2026 14:51",
+		"initialize" : "ek-MCPServer 11/5/2026 11:42",
+		"inputSchema" : "jpau 3/24/2026 14:50",
+		"maxStackFrames" : "ek-MCPServer 11/5/2026 12:47",
+		"maxValueSize" : "ek-MCPServer 11/5/2026 12:47",
+		"realTranscriptFrom:" : "ek-MCPServer 11/5/2026 11:48",
+		"sessionResults" : "jpau 3/24/2026 14:52",
+		"shutDown:" : "ek-MCPServer 11/5/2026 11:42",
+		"toolName" : "jpau 3/24/2026 14:51" },
+	"instance" : {
+		"errorMessageOf:" : "ek-MCPServer 11/5/2026 12:47",
+		"evaluate:" : "ek-MCPServer 11/5/2026 12:48",
+		"execute:" : "ek-MCPServer 11/5/2026 12:49",
+		"printFrame:on:" : "ek-MCPServer 11/5/2026 12:47",
+		"printValue:" : "ek-MCPServer 11/5/2026 12:47",
+		"stackTraceOf:" : "ek-MCPServer 11/5/2026 12:47",
+		"syntaxErrorMessage:in:" : "ek-MCPServer 11/5/2026 11:55" } }

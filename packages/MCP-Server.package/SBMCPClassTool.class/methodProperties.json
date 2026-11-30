@@ -1,0 +1,11 @@
+{
+	"class" : {
+		"description" : "jpau 3/28/2026 09:57",
+		"inputSchema" : "jpau 3/28/2026 10:00",
+		"toolName" : "jpau 3/28/2026 10:33" },
+	"instance" : {
+		"createClass:name:" : "leo-MCPServer 10/14/2026 11:33",
+		"deleteClass:" : "leo-MCPServer 10/14/2026 11:33",
+		"execute:" : "jpau 3/28/2026 10:02",
+		"modifyClass:name:" : "leo-MCPServer 10/14/2026 11:33",
+		"renameClass:newName:" : "leo-MCPServer 10/14/2026 11:33" } }
