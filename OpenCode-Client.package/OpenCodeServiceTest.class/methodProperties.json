@@ -1,0 +1,8 @@
+{
+	"class" : {
+		 },
+	"instance" : {
+		"testATerminalStateIsReadWhileTheTuiKeepsWritingIt" : "jl-MCPServer 11/27/2026 15:59",
+		"testNoFileMeansNoTerminalState" : "jl-MCPServer 11/27/2026 15:59",
+		"testTheRegistrationFileIsInTheLocalStateDirectory" : "jl-MCPServer 11/27/2026 15:44",
+		"testTheRegistrationGivesUrlAndBasicAuthForUserOpencode" : "jl-MCPServer 11/27/2026 15:44" } }

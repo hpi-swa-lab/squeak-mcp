@@ -1,0 +1,22 @@
+{
+	"class" : {
+		"current" : "jl-MCPServer 11/27/2026 15:43",
+		"fromRegistration:" : "jl-MCPServer 11/27/2026 15:43",
+		"isFresh:" : "jl-MCPServer 11/27/2026 15:58",
+		"registrationPath" : "jl-MCPServer 11/27/2026 15:58",
+		"stateDirectory" : "jl-MCPServer 11/27/2026 15:58",
+		"terminalState:" : "jl-MCPServer 11/27/2026 15:58",
+		"terminalStatePathFor:" : "jl-MCPServer 11/27/2026 15:58",
+		"unixMilliseconds" : "jl-MCPServer 11/27/2026 15:58" },
+	"instance" : {
+		"activeSessions" : "jl-MCPServer 11/27/2026 15:58",
+		"allMessagesOf:" : "jl-MCPServer 12/3/2026 11:27",
+		"authorization" : "jl-MCPServer 11/27/2026 15:43",
+		"get:" : "jl-MCPServer 11/27/2026 15:43",
+		"getPage:" : "jl-MCPServer 12/3/2026 11:27",
+		"messagesOf:newest:" : "jl-MCPServer 12/3/2026 11:27",
+		"post:json:" : "jl-MCPServer 11/30/2026 13:22",
+		"rpc:method:input:directory:" : "jl-MCPServer 11/30/2026 13:22",
+		"session:" : "jl-MCPServer 11/27/2026 15:58",
+		"setUrl:password:" : "jl-MCPServer 11/27/2026 15:43",
+		"url" : "jl-MCPServer 11/27/2026 15:43" } }
