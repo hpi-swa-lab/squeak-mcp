@@ -4,5 +4,6 @@
 	"instance" : {
 		"testATerminalStateIsReadWhileTheTuiKeepsWritingIt" : "jl-MCPServer 11/27/2026 15:59",
 		"testNoFileMeansNoTerminalState" : "jl-MCPServer 11/27/2026 15:59",
+		"testTheLastTerminalStateOutlivesTheTui" : "jl-MCPServer 12/7/2026 10:35",
 		"testTheRegistrationFileIsInTheLocalStateDirectory" : "jl-MCPServer 11/27/2026 15:44",
 		"testTheRegistrationGivesUrlAndBasicAuthForUserOpencode" : "jl-MCPServer 11/27/2026 15:44" } }
