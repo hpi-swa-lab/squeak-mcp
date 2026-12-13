@@ -1,14 +1,20 @@
 {
 	"class" : {
-		"description" : "MCPServer (ek) 11/5/2026 17:48",
-		"inputSchema" : "MCPServer (ek) 11/5/2026 17:48",
+		"description" : "MCPServer (ek) 12/11/2026 20:27",
+		"inputSchema" : "MCPServer (ek) 12/11/2026 20:27",
+		"maxBatchSize" : "MCPServer (ek) 12/11/2026 20:26",
 		"toolName" : "jpau 3/28/2026 10:33" },
 	"instance" : {
 		"addMethod:class:className:" : "MCPServer (ek) 11/5/2026 13:39",
 		"classFor:" : "jpau 3/28/2026 10:23",
 		"deleteMethod:className:methodName:" : "MCPServer (leo) 10/14/2026 11:33",
-		"execute:" : "MCPServer (ek) 11/5/2026 17:48",
+		"execute:" : "MCPServer (ek) 12/11/2026 20:26",
+		"executeBatch:" : "MCPServer (ek) 12/11/2026 20:27",
+		"labelOf:" : "MCPServer (ek) 12/11/2026 20:27",
 		"listVersions:className:methodName:" : "MCPServer (ek) 11/5/2026 17:48",
 		"modifyMethod:class:className:methodName:" : "MCPServer (ek) 11/5/2026 13:39",
+		"plan:planned:" : "MCPServer (ek) 12/11/2026 20:27",
+		"replace:with:in:all:method:" : "MCPServer (ek) 12/11/2026 20:26",
 		"revertMethod:class:className:methodName:" : "MCPServer (ek) 11/5/2026 17:48",
+		"syntaxErrorOf:in:" : "MCPServer (ek) 12/11/2026 20:26",
 		"versionsOf:selector:" : "MCPServer (ek) 11/5/2026 17:48" } }
