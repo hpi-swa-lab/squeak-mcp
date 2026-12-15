@@ -1,0 +1,1 @@
+I test adding and running custom tools. My temporary tools start with 'zzTest' and are removed after each test.

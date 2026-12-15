@@ -1,0 +1,22 @@
+{
+	"class" : {
+		 },
+	"instance" : {
+		"add:run:" : "MCPServer (ek) 12/15/2026 17:22",
+		"add:run:remove:" : "MCPServer (ek) 12/15/2026 18:06",
+		"assertRefused:because:" : "MCPServer (ek) 12/15/2026 17:22",
+		"call:with:" : "MCPServer (ek) 12/15/2026 17:22",
+		"resultsOf:" : "MCPServer (ek) 12/15/2026 17:22",
+		"setUp" : "MCPServer (ek) 12/15/2026 17:22",
+		"tearDown" : "MCPServer (ek) 12/15/2026 17:22",
+		"testAddAndRun" : "MCPServer (ek) 12/15/2026 17:22",
+		"testAddRunAndRemove" : "MCPServer (ek) 12/15/2026 18:06",
+		"testMistakeAddsNothing" : "MCPServer (ek) 12/15/2026 17:22",
+		"testRefuseOtherMethods" : "MCPServer (ek) 12/15/2026 17:22",
+		"testRefuseWithoutComment" : "MCPServer (ek) 12/15/2026 17:22",
+		"testRemoveAfterFailure" : "MCPServer (ek) 12/15/2026 18:06",
+		"testRemoveOnlyCustomTools" : "MCPServer (ek) 12/15/2026 18:06",
+		"testSourceTools" : "MCPServer (ek) 12/15/2026 17:22",
+		"testStopAtFirstFailure" : "MCPServer (ek) 12/15/2026 17:22",
+		"testTimeout" : "MCPServer (ek) 12/15/2026 17:22",
+		"testUpdate" : "MCPServer (ek) 12/15/2026 17:22" } }
