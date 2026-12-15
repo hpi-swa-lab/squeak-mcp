@@ -5,6 +5,6 @@ call: toolName
 	| content |
 	content := SBMCPServer new
 		callTool: toolName
-		arguments: Dictionary new
-		in: (SBMCPServer registryFor: {tool. SBMCPListCategoriesTool}).
+		arguments: (Dictionary new at: 'expression' put: '3 + 4'; yourself)
+		in: (SBMCPServer registryFor: {tool. SBMCPEvaluateTool}).
 	^ Json readFrom: (content first at: 'text') readStream

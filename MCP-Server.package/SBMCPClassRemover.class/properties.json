@@ -1,0 +1,15 @@
+{
+	"category" : "MCP-Server-Helpers",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"classNames",
+		"forcedNames" ],
+	"name" : "SBMCPClassRemover",
+	"pools" : [
+		 ],
+	"super" : "Object",
+	"type" : "normal" }

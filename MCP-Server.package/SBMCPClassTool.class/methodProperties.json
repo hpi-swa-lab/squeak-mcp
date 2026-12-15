@@ -1,11 +1,26 @@
 {
 	"class" : {
-		"description" : "jpau 3/28/2026 09:57",
-		"inputSchema" : "jpau 3/28/2026 10:00",
+		"actions" : "MCPServer (ek) 12/15/2026 19:00",
+		"definitionKeys" : "MCPServer (ek) 12/15/2026 19:00",
+		"description" : "MCPServer (ek) 12/15/2026 19:00",
+		"entryProperties" : "MCPServer (ek) 12/15/2026 19:00",
+		"inputSchema" : "MCPServer (ek) 12/15/2026 19:00",
+		"maxBatchSize" : "MCPServer (ek) 12/15/2026 19:00",
 		"toolName" : "jpau 3/28/2026 10:33" },
 	"instance" : {
-		"createClass:name:" : "MCPServer (leo) 10/14/2026 11:33",
-		"deleteClass:" : "MCPServer (leo) 10/14/2026 11:33",
-		"execute:" : "jpau 3/28/2026 10:02",
-		"modifyClass:name:" : "MCPServer (leo) 10/14/2026 11:33",
-		"renameClass:newName:" : "MCPServer (leo) 10/14/2026 11:33" } }
+		"action:class:with:" : "MCPServer (ek) 12/15/2026 19:00",
+		"applyAll:addResultsTo:" : "MCPServer (ek) 12/15/2026 19:00",
+		"classNamed:" : "MCPServer (ek) 12/15/2026 19:00",
+		"create:" : "MCPServer (ek) 12/15/2026 19:00",
+		"delete:" : "MCPServer (ek) 12/15/2026 19:00",
+		"execute:" : "MCPServer (ek) 12/15/2026 19:15",
+		"exists:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"modify:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithCreate:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithEntries:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithEntry:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithModify:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithNewName:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithRename:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"problemWithSuperclass:planned:" : "MCPServer (ek) 12/15/2026 19:00",
+		"rename:" : "MCPServer (ek) 12/15/2026 19:00" } }

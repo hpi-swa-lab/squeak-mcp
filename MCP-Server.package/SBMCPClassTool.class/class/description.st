@@ -1,3 +1,4 @@
 accessing
 description
-	^ 'Manage classes: create, modify, rename, or delete. Use action parameter to specify operation.'
+
+	^ 'Create, modify, rename or delete classes: one with action and name, or several at once with the classes parameter.'

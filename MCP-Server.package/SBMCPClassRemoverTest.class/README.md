@@ -1,0 +1,1 @@
+I test the checks before deleting classes with temporary classes, whose names start with ZZRemover. For classes of Squeak itself I only ask for the problems and never call #remove.

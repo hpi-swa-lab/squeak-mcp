@@ -1,0 +1,15 @@
+{
+	"category" : "MCP-Server-Helpers",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"root",
+		"path" ],
+	"name" : "SBMCPInspection",
+	"pools" : [
+		 ],
+	"super" : "Object",
+	"type" : "normal" }

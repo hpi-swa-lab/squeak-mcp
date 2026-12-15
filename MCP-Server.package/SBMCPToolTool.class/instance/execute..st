@@ -3,9 +3,9 @@ execute: arguments
 	"Check everything first, so that a mistake in the request changes and runs nothing."
 
 	| sources calls removals added problem results response |
-	sources := (self from: arguments get: 'toolsToAddOrUpdate' ifAbsent: [nil]) ifNil: [#()].
-	calls := (self from: arguments get: 'toolsToRun' ifAbsent: [nil]) ifNil: [#()].
-	removals := (self from: arguments get: 'toolsToRemove' ifAbsent: [nil]) ifNil: [#()].
+	sources := (self listFrom: arguments get: 'toolsToAddOrUpdate') ifNil: [#()].
+	calls := (self listFrom: arguments get: 'toolsToRun') ifNil: [#()].
+	removals := (self listFrom: arguments get: 'toolsToRemove') ifNil: [#()].
 	({sources. calls. removals} allSatisfy: [:each | each isArray]) ifFalse: [^ self errorResult: 'toolsToAddOrUpdate, toolsToRun and toolsToRemove must be lists'].
 	({sources. calls. removals} allSatisfy: [:each | each isEmpty]) ifTrue: [^ self errorResult: 'Nothing to do: toolsToAddOrUpdate, toolsToRun or toolsToRemove is required'].
 	sources := sources collect: [:each | each asString withSqueakLineEndings].

@@ -1,0 +1,13 @@
+{
+	"class" : {
+		"maxObjects" : "MCPServer (ek) 12/15/2026 19:15",
+		"maxValueSize" : "MCPServer (ek) 12/15/2026 19:15",
+		"on:messages:" : "MCPServer (ek) 12/15/2026 19:15" },
+	"instance" : {
+		"findInstances" : "MCPServer (ek) 12/15/2026 19:15",
+		"printObject:number:on:" : "MCPServer (ek) 12/15/2026 19:15",
+		"printOn:" : "MCPServer (ek) 12/15/2026 19:15",
+		"printSubclassCountsOn:" : "MCPServer (ek) 12/15/2026 19:15",
+		"printValue:" : "MCPServer (ek) 12/15/2026 19:15",
+		"setClass:messages:" : "MCPServer (ek) 12/15/2026 19:15",
+		"valueOf:in:" : "MCPServer (ek) 12/15/2026 19:15" } }

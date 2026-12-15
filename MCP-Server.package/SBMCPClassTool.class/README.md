@@ -1,1 +1,1 @@
-A MCP server tool for managing classes - supports create, modify, rename, and delete operations.
+I create, modify, rename and delete classes, one or several per request. I check all changes before the first one is applied. Deletions come last and go through SBMCPClassRemover.

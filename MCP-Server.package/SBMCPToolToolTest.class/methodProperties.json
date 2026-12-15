@@ -11,6 +11,7 @@
 		"tearDown" : "MCPServer (ek) 12/15/2026 17:22",
 		"testAddAndRun" : "MCPServer (ek) 12/15/2026 17:22",
 		"testAddRunAndRemove" : "MCPServer (ek) 12/15/2026 18:06",
+		"testListTools" : "MCPServer (ek) 12/15/2026 18:54",
 		"testMistakeAddsNothing" : "MCPServer (ek) 12/15/2026 17:22",
 		"testRefuseOtherMethods" : "MCPServer (ek) 12/15/2026 17:22",
 		"testRefuseWithoutComment" : "MCPServer (ek) 12/15/2026 17:22",

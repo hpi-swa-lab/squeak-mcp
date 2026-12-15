@@ -1,0 +1,14 @@
+{
+	"class" : {
+		 },
+	"instance" : {
+		"assertRefused:because:" : "MCPServer (ek) 12/15/2026 18:55",
+		"create:superclass:" : "MCPServer (ek) 12/15/2026 18:55",
+		"tearDown" : "MCPServer (ek) 12/15/2026 18:55",
+		"testAllOrNothing" : "MCPServer (ek) 12/15/2026 18:55",
+		"testForce" : "MCPServer (ek) 12/15/2026 19:00",
+		"testRefuseInstances" : "MCPServer (ek) 12/15/2026 18:55",
+		"testRefuseReferences" : "MCPServer (ek) 12/15/2026 18:55",
+		"testRefuseSubclasses" : "MCPServer (ek) 12/15/2026 19:00",
+		"testRemoveTogether" : "MCPServer (ek) 12/15/2026 18:55",
+		"testSqueakIsProtected" : "MCPServer (ek) 12/15/2026 18:54" } }

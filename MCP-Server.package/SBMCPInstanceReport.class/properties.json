@@ -1,0 +1,16 @@
+{
+	"category" : "MCP-Server-Helpers",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"class",
+		"messages",
+		"instances" ],
+	"name" : "SBMCPInstanceReport",
+	"pools" : [
+		 ],
+	"super" : "Object",
+	"type" : "normal" }

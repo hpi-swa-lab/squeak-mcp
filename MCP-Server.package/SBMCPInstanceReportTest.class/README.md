@@ -1,0 +1,1 @@
+I test the tools that look at living objects: instancesOf:values: and worldOverview. I use two temporary classes, whose names start with ZZReport.

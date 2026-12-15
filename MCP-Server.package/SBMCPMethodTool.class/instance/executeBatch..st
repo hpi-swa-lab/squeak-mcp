@@ -3,6 +3,7 @@ executeBatch: someEntries
 	"All or nothing: every entry is checked first (see #plan:planned:), then all are applied in order. If one fails, nothing changes and the error names it."
 
 	| planned changes error |
+	someEntries isArray ifFalse: [^ self errorResult: 'methods must be a list'].
 	someEntries isEmpty ifTrue: [^ self errorResult: 'methods is empty'].
 	someEntries size > self class maxBatchSize ifTrue: [
 		^ self errorResult: 'At most ' , self class maxBatchSize printString , ' methods per call'].

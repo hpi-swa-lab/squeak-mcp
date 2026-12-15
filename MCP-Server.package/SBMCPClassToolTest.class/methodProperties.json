@@ -1,0 +1,20 @@
+{
+	"class" : {
+		 },
+	"instance" : {
+		"assert:failsWith:" : "MCPServer (ek) 12/15/2026 19:01",
+		"classNamed:" : "MCPServer (ek) 12/15/2026 19:01",
+		"entry:name:with:" : "MCPServer (ek) 12/15/2026 19:01",
+		"executeAll:" : "MCPServer (ek) 12/15/2026 19:01",
+		"tearDown" : "MCPServer (ek) 12/15/2026 19:01",
+		"temporaryCategory" : "MCPServer (ek) 12/15/2026 19:01",
+		"testCommentLineEndings" : "MCPServer (ek) 12/15/2026 19:01",
+		"testCreateDoesNotOverwrite" : "MCPServer (ek) 12/15/2026 19:01",
+		"testCreateSeveral" : "MCPServer (ek) 12/15/2026 19:01",
+		"testDeleteAfterMovingSubclass" : "MCPServer (ek) 12/15/2026 19:01",
+		"testListAsJsonString" : "MCPServer (ek) 12/15/2026 19:15",
+		"testMistakeChangesNothing" : "MCPServer (ek) 12/15/2026 19:01",
+		"testModifyKeepsTheRest" : "MCPServer (ek) 12/15/2026 19:01",
+		"testRefusedDeletionReportsOtherChanges" : "MCPServer (ek) 12/15/2026 19:01",
+		"testRenameAndUse" : "MCPServer (ek) 12/15/2026 19:01",
+		"testSingle" : "MCPServer (ek) 12/15/2026 19:01" } }

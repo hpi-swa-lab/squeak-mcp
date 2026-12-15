@@ -1,0 +1,14 @@
+{
+	"category" : "MCP-Server-Tests",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"objects" ],
+	"name" : "SBMCPInstanceReportTest",
+	"pools" : [
+		 ],
+	"super" : "TestCase",
+	"type" : "normal" }

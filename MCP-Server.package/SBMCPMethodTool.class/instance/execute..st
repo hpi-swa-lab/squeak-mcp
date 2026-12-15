@@ -2,7 +2,7 @@ executing
 execute: arguments
 	| action className methodName theClass |
 	"Several methods at once (see #executeBatch:)"
-	(self from: arguments get: 'methods' ifAbsent: nil) ifNotNil: [:entries |
+	(self listFrom: arguments get: 'methods') ifNotNil: [:entries |
 		^ self executeBatch: entries].
 	action := self from: arguments get: 'action' ifAbsent: ''.
 	className := self from: arguments get: 'class' ifAbsent: ''.
