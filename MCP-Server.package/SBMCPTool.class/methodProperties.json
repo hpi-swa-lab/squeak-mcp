@@ -1,8 +1,11 @@
 {
 	"class" : {
+		"asBrokenToolDefinition:" : "MCPServer (ek) 12/15/2026 18:34",
 		"asToolDefinition" : "japu 3/24/2026 11:35",
 		"authorLock" : "MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (ek)))))))))))) 11/5/2026 11:34",
 		"beginMCPAuthorship" : "MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (ek)))))))))))) 11/5/2026 11:34",
+		"caughtExceptions" : "MCPServer (ek) 12/15/2026 18:34",
+		"definitionProblem" : "MCPServer (ek) 12/15/2026 18:34",
 		"description" : "japu 3/24/2026 11:33",
 		"endMCPAuthorship" : "MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (ek)))))))))))) 11/5/2026 11:34",
 		"evaluationPriority" : "MCPServer (ek) 11/5/2026 16:02",
@@ -14,6 +17,7 @@
 		"mcpAuthorInitials" : "MCPServer (leo) 10/14/2026 11:38",
 		"mcpAuthorInitialsFor:" : "MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (ek)))))))))))) 11/5/2026 11:34",
 		"parameterNamed:type:description:" : "japu 3/24/2026 11:36",
+		"problemInDefinition:" : "MCPServer (ek) 12/15/2026 18:34",
 		"toolName" : "japu 3/24/2026 11:32",
 		"userInitialsFrom:" : "MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (MCPServer (ek)))))))))))) 11/5/2026 11:34" },
 	"instance" : {
@@ -22,10 +26,11 @@
 		"contentFor:" : "MCPServer (ek) 11/5/2026 13:06",
 		"errorMessageOf:" : "MCPServer (ek) 11/5/2026 13:12",
 		"errorResult:" : "MCPServer 3/28/2026 11:33",
+		"errorResultFor:" : "MCPServer (ek) 12/15/2026 18:34",
 		"execute:" : "jpau 3/28/2026 11:36",
 		"from:get:ifAbsent:" : "japu 3/24/2026 13:25",
 		"getAndClearSystemActivities" : "MCPServer 4/14/2026 14:50",
-		"inUIProcess:seconds:ifTimedOut:" : "MCPServer (ek) 11/5/2026 13:50",
+		"inUIProcess:seconds:ifTimedOut:" : "MCPServer (ek) 12/15/2026 18:34",
 		"integerFrom:get:ifAbsent:" : "MCPServer (ek) 11/5/2026 13:37",
 		"prefixForActivityType:" : "MCPServer 3/28/2026 11:32",
 		"printFrame:on:" : "MCPServer (ek) 11/5/2026 13:12",

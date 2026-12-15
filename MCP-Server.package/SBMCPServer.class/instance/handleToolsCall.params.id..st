@@ -1,17 +1,14 @@
 mcp-protocol
 handleToolsCall: request params: params id: id
-	| toolName arguments toolClass tool result |
+	| toolName arguments registry |
 	toolName := params at: 'name' ifAbsent: [''].
 	arguments := params at: 'arguments' ifAbsent: [Dictionary new].
 
-	toolClass := self class availableTools
-		detect: [:each | each toolName = toolName]
-		ifNone: [^ self sendError: request code: -32602 message: 'Unknown tool: ', toolName id: id].
+	registry := self class registryFor: self class availableTools.
+	(registry includesKey: toolName)
+		ifFalse: [^ self sendError: request code: -32602 message: 'Unknown tool: ', toolName id: id].
 
-	tool := toolClass new.
-	result := [tool execute: arguments] on: Error do: [:ex | tool errorResult: ex messageText].
-	
-	[MCPToolLogger current logTool: toolName arguments: arguments result: result]
-		on: Error do: [:ex | "ignore logging errors"].
-
-	^ self sendToolResult: request content: (tool contentFor: result) id: id
+	^ self
+		sendToolResult: request
+		content: (self callTool: toolName arguments: arguments in: registry)
+		id: id

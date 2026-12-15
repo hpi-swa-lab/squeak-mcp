@@ -1,0 +1,16 @@
+{
+	"category" : "MCP-Server-Tests",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		"ExecuteBlock",
+		"NameBlock",
+		"SchemaBlock" ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		 ],
+	"name" : "SBMCPToolForTest",
+	"pools" : [
+		 ],
+	"super" : "SBMCPTool",
+	"type" : "normal" }

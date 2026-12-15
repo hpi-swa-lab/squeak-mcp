@@ -1,0 +1,1 @@
+I am a tool that SBMCPServerTest can break in different ways. I say that I am abstract, so the real server never lists me.

@@ -1,0 +1,4 @@
+accessing
+inputSchema
+
+	^ SchemaBlock value

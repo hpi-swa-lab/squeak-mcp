@@ -7,7 +7,7 @@ inUIProcess: aBlock seconds: seconds ifTimedOut: timeoutBlock
 	Project current addDeferredUIMessage: [
 		timedOut ifFalse: [
 			[result := aBlock value]
-				on: Error do: [:ex | error := self errorMessageOf: ex].
+				on: self class caughtExceptions do: [:ex | error := self errorMessageOf: ex].
 			done signal]].
 	(done waitTimeoutMSecs: seconds * 1000) ifTrue: [
 		timedOut := true.

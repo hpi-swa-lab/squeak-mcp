@@ -1,0 +1,4 @@
+accessing
+toolName
+
+	^ NameBlock value
