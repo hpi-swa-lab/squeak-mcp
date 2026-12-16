@@ -4,8 +4,8 @@ problemWithSource: aSource
 
 	| selector |
 	selector := (self selectorOf: aSource) ifNil: [^ 'the source has no valid method header'].
-	((self class canUnderstand: selector) and: [(self class availableTools includes: selector) not])
+	((self class canUnderstand: selector) and: [(self isOwnTool: selector) not])
 		ifTrue: [^ 'this name is already used by a method that is not a custom tool'].
 	(SBMCPMethodTool new syntaxErrorOf: aSource in: self class) ifNotNil: [:error | ^ error].
-	(self class commentIn: aSource) ifEmpty: [^ 'a comment that says what the tool does is required'].
+	(self class commentIn: aSource of: self class) ifEmpty: [^ 'a comment that says what the tool does is required'].
 	^ nil

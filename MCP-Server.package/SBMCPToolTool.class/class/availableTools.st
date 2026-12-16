@@ -1,4 +1,5 @@
-accessing
+available tools
 availableTools
+	"Answer the methods of all tools that can be run."
 
-	^ self organization listAtCategoryNamed: #customTools
+	^ self ownTools , self projectTools

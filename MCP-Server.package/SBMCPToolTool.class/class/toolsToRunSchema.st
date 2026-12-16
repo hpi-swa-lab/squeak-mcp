@@ -8,7 +8,7 @@ toolsToRunSchema
 		at: 'items' put: (Dictionary new
 			at: 'type' put: 'object';
 			at: 'properties' put: (Dictionary new
-				at: 'name' put: (self parameterNamed: 'name' type: 'string' description: 'Selector of the tool, e.g. "sourceOfClasses:"');
+				at: 'name' put: (self parameterNamed: 'name' type: 'string' description: 'Name of the tool, without its argument names, e.g. "sourceOfClasses:" or "PowerSqueak class>>open"');
 				at: 'arguments' put: (self argumentsSchema);
 				at: 'timeout' put: (self parameterNamed: 'timeout' type: 'integer' description: 'Seconds after which the tool is stopped (default ' , self defaultTimeout printString , ')');
 				yourself);
