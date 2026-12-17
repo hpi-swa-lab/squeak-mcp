@@ -16,7 +16,21 @@ SqueakMCP bridges AI coding assistants with the Squeak programming environment. 
 ### Setup
 
 **Load the MCP Server in Squeak**  
-*TODO*
+You can install SqueakMCP via Metacello. Alternatively, install a git client like [git/s](https://github.com/hpi-swa/git-s) and clone the repository there.
+
+```smalltalk
+Metacello new
+        baseline: 'SqueakMCP';
+        repository: 'github://hpi-swa-lab/squeak-mcp:main';
+        load.
+```
+
+The following Metacello configurations are available:
+
+| Group | Contents |
+|---|---|
+| `default` | `MCP-Server` and `MCP-Tools` |
+| `OpenCode` | everything in `default`, plus `OpenCode-Client` and the [STON](https://github.com/squeak-smalltalk/squeak-ston) library it needs |
 
 **Start the MCP Server**  
 ```smalltalk
