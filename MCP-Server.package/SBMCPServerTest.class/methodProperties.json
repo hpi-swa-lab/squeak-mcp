@@ -17,4 +17,6 @@
 		"testInvalidResult" : "MCPServer (ek) 12/15/2026 18:34",
 		"testInvalidSchema" : "MCPServer (ek) 12/15/2026 18:34",
 		"testMissingName" : "MCPServer (ek) 12/15/2026 18:34",
+		"testStartOnUsedPort" : "MCPServer (ek) 12/17/2026 20:14",
+		"testStartWhenAlreadyRunning" : "MCPServer (ek) 12/17/2026 20:14",
 		"testWarningInTool" : "MCPServer (ek) 12/15/2026 18:34" } }

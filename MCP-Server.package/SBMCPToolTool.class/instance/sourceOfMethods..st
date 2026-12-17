@@ -6,9 +6,10 @@ sourceOfMethods: methodNames
 		methodNames do: [:each | | parts class implementor |
 			parts := each findBetweenSubStrs: #('>>').
 			class := SBMCPMethodTool new classFor: parts first withBlanksTrimmed.
-			class isString ifTrue: [self error: class].
-			implementor := (class whichClassIncludesSelector: parts last withBlanksTrimmed asSymbol)
-				ifNil: [self error: 'Method not found: ', each].
-			stream
-				nextPutAll: '--- '; nextPutAll: implementor name; nextPutAll: '>>'; nextPutAll: parts last withBlanksTrimmed; cr;
-				nextPutAll: (implementor sourceCodeAt: parts last withBlanksTrimmed asSymbol) asString; cr; cr]]
+			implementor := class isString ifFalse: [
+				class whichClassIncludesSelector: parts last withBlanksTrimmed asSymbol].
+			implementor
+				ifNil: [stream nextPutAll: '--- NOT FOUND: '; nextPutAll: each; cr; cr]
+				ifNotNil: [stream
+					nextPutAll: '--- '; nextPutAll: implementor name; nextPutAll: '>>'; nextPutAll: parts last withBlanksTrimmed; cr;
+					nextPutAll: (implementor sourceCodeAt: parts last withBlanksTrimmed asSymbol) asString; cr; cr]]]
