@@ -1,0 +1,1 @@
+The shared OpenCode 2 background service. It registers its URL and a password in a file; every request needs that password as Basic auth with the user opencode. Read the file again for each use: a restarted service has a new port and password.
