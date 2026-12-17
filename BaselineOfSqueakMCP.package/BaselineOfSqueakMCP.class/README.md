@@ -1,0 +1,1 @@
+I tell Metacello how to load the MCP server for Squeak. My default group is the server (MCP-Server) and its tools for people (MCP-Tools). The group 'OpenCode' adds the chat interface in Squeak (OpenCode-Client), which also needs the STON library.
