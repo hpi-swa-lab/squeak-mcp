@@ -1,16 +1,17 @@
-baselines
+baseline
 baseline: spec
-	<baseline>
+	"JSON and WebClient are part of Squeak."
 
-	spec
-		for: #common
-		do: [
-			spec blessing: #baseline.
+	<baseline>
+	spec for: #common do: [
+		spec baseline: 'Ston' with: [
 			spec
-				package: 'MCP-Server';
-				package: 'MCP-Tools';
-				package: 'OpenCode-Client';
-				
-				group: 'default' with: #('full');
-				group: 'core' with: #('MCP-Server');
-				group: 'full' with: #('MCP-Server' 'MCP-Tools' 'OpenCode-Client')].
+				repository: 'github://squeak-smalltalk/squeak-ston:squeak/repository';
+				loads: #('Core')].
+		spec
+			package: 'MCP-Server';
+			package: 'MCP-Tools' with: [spec requires: #('MCP-Server')];
+			package: 'OpenCode-Client' with: [spec requires: #('MCP-Server' 'Ston')].
+		spec
+			group: 'default' with: #('MCP-Server' 'MCP-Tools');
+			group: 'OpenCode' with: #('default' 'OpenCode-Client')]
